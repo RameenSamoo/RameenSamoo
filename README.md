@@ -17,14 +17,6 @@
 
 ---
 
-### 🛠️ Languages, Frameworks & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,html,css,flask,mysql,sqlite,linux,git,github,vscode,visualstudio,arduino&perline=8" alt="Tech Stack Icons" />
-</p>
-
----
-
 ### 🚀 Featured Projects
 
 - **[GhostHunter 2D – Probabilistic AI Maze Game](https://github.com/RameenSamoo/GhostHunter_AI-Lab)** (`Python`, `Pygame`, `NumPy`, `SQLite`, `Pytest`)  
@@ -42,6 +34,14 @@
 - **Software Architecture & Engineering:** 4-Tier Layered Architecture (`Controller → Service → Repository → DB`), OOP, Design Patterns, Software Requirements & Architecture
 - **Artificial Intelligence & Algorithms:** Hidden Markov Models (Forward Filtering), Constraint Satisfaction Problems (CSP), BFS / A* / Dijkstra's Graph Search, Data Structures & Algorithms
 - **Systems & Concurrency:** Operating Systems, Multithreading & Synchronization (`C++20`, Mutexes, Semaphores, Condition Variables), Computer Organization & x86 Assembly
+
+---
+
+### 🛠️ Languages, Frameworks & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,html,css,flask,mysql,sqlite,linux,git,github,vscode,visualstudio,arduino&perline=8" alt="Tech Stack Icons" />
+</p>
 
 ---
 
