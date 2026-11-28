@@ -23,33 +23,18 @@
   <img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,html,css,flask,mysql,sqlite,linux,git,github,vscode,visualstudio,arduino&perline=8" alt="Tech Stack Icons" />
 </p>
 
-#### **Programming Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![x86 Assembly](https://img.shields.io/badge/x86_Assembly-5277C3?style=for-the-badge&logo=intel&logoColor=white)
+---
 
-#### **Frameworks, Libraries & Databases**
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=for-the-badge&logo=python&logoColor=yellow)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+### 🚀 Featured Projects
 
-#### **Tools & Platforms**
-![Linux](https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+- **[GhostHunter 2D – Probabilistic AI Maze Game](https://github.com/RameenSamoo/GhostHunter_AI-Lab)** (`Python`, `Pygame`, `NumPy`, `SQLite`, `Pytest`)  
+  Real-time 2D strategy game featuring a **Hidden Markov Model (Forward Filter)** for tracking an invisible ghost under partial observability, **CSP backtracking** maze generation, **BFS/A\*** optimal pathfinding, and an autonomous **PEAS AI opponent**.
+
+- **[ExpenseMate – Personal Finance & Expense Manager](https://github.com/RameenSamoo/ExpenseMate)** (`Python`, `Flask`, `SQLite`, `JavaScript`, `Chart.js`, `Pytest`)  
+  Full-stack financial management web application built with a strict **4-tier layered architecture** (`Controller → Service → Repository → Database`), versioned database migrations, interactive analytics dashboards, and automated testing.
+
+- **JourneyHub – Full-Stack Travel Planning System** (`MySQL`, `HTML5`, `CSS3`, `JavaScript`)  
+  Full-stack travel planning platform supporting custom itinerary building, user reviews, personalized destination recommendations, and a normalized relational MySQL database schema with an admin portal.
 
 ---
 
@@ -57,3 +42,19 @@
 - **Software Architecture & Engineering:** 4-Tier Layered Architecture (`Controller → Service → Repository → DB`), OOP, Design Patterns, Software Requirements & Architecture
 - **Artificial Intelligence & Algorithms:** Hidden Markov Models (Forward Filtering), Constraint Satisfaction Problems (CSP), BFS / A* / Dijkstra's Graph Search, Data Structures & Algorithms
 - **Systems & Concurrency:** Operating Systems, Multithreading & Synchronization (`C++20`, Mutexes, Semaphores, Condition Variables), Computer Organization & x86 Assembly
+
+---
+
+### 📫 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/rameen-samoo/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="45" />
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/RameenSamoo" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45" />
+  </a>&nbsp;&nbsp;
+  <a href="mailto:rameensamoo@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="45" />
+  </a>
+</p>
