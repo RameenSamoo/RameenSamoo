@@ -5,10 +5,6 @@
 ### **Software Engineering Undergraduate @ FAST-NUCES, Karachi**
 *Building across Full-Stack Web Development, Systems Programming, and Artificial Intelligence*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rameen%20Samoo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rameen-samoo/)
-[![Gmail](https://img.shields.io/badge/Email-rameensamoo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rameensamoo@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-RameenSamoo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RameenSamoo)
-
 </div>
 
 ---
@@ -22,6 +18,10 @@
 ---
 
 ### 🛠️ Languages, Frameworks & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,html,css,flask,mysql,sqlite,linux,git,github,vscode,visualstudio,arduino&perline=8" alt="Tech Stack Icons" />
+</p>
 
 #### **Programming Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
