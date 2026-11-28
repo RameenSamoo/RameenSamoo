@@ -25,8 +25,8 @@ Real-time 2D strategy game featuring a **Hidden Markov Model (Forward Filter)** 
 - **[ExpenseMate – Personal Finance & Expense Manager](https://github.com/RameenSamoo/ExpenseMate)** (`Python`, `Flask`, `SQLite`, `JavaScript`, `Chart.js`, `Pytest`)
 Full-stack financial management web application built with a strict **4-tier layered architecture** (`Controller → Service → Repository → Database`), versioned database migrations, interactive analytics dashboards, and automated testing.
 
-- **[Restaurant Order Management System – Multithreaded OS Simulator](https://github.com/RameenSamoo/Restaurant-Order-Management-System)** (`C++20`, `ncurses`, `Linux`, `Multithreading & Synchronization`)  
-  Multithreaded restaurant simulation with a live **ncurses** terminal dashboard demonstrating 16 Operating Systems concepts using mutex locks, condition variables, semaphores, and atomic counters for safe concurrent access.
+- **[Restaurant Order Management System – Multithreaded OS Simulator](https://github.com/RameenSamoo/Restaurant-Order-Management-System)** (`C++20`, `ncurses`, `Linux`, `Multithreading & Synchronization`)
+Multithreaded restaurant simulation with a live **ncurses** terminal dashboard demonstrating 16 Operating Systems concepts using mutex locks, condition variables, semaphores, and atomic counters for safe concurrent access.
 
 ---
 
@@ -40,7 +40,22 @@ Full-stack financial management web application built with a strict **4-tier lay
 ### 🛠️ Languages, Frameworks & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,html,css,flask,mysql,sqlite,linux,git,github,vscode,visualstudio,arduino&perline=8" alt="Tech Stack Icons" />
+  <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C" /></a>
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++" /></a>
+  <a href="https://www.java.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" /></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS3" /></a>
+  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=flask" width="40" height="40" alt="Flask" /></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" /></a>
+  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=sqlite" width="40" height="40" alt="SQLite" /></a>
+  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=arduino" width="40" height="40" alt="Arduino" /></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" /></a>
+  <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" /></a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code" /></a>
+  <a href="https://visualstudio.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=visualstudio" width="40" height="40" alt="Visual Studio" /></a>
+  <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu Linux" /></a>
 </p>
 
 ---
@@ -48,13 +63,7 @@ Full-stack financial management web application built with a strict **4-tier lay
 ### 📫 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/rameen-samoo/" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="45" />
-</a>&nbsp;&nbsp;
-<a href="https://github.com/RameenSamoo" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45" />
-</a>&nbsp;&nbsp;
-<a href="mailto:rameensamoo@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="45" />
-</a>
+  <a href="https://www.linkedin.com/in/rameen-samoo/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a>
+  <a href="https://github.com/RameenSamoo" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" /></a>
+  <a href="mailto:rameensamoo@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" /></a>
 </p>
