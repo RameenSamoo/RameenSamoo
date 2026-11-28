@@ -19,14 +19,14 @@
 
 ### 🚀 Featured Projects
 
-- **[GhostHunter 2D – Probabilistic AI Maze Game](https://github.com/RameenSamoo/GhostHunter_AI-Lab)** (`Python`, `Pygame`, `NumPy`, `SQLite`, `Pytest`)  
-  Real-time 2D strategy game featuring a **Hidden Markov Model (Forward Filter)** for tracking an invisible ghost under partial observability, **CSP backtracking** maze generation, **BFS/A\*** optimal pathfinding, and an autonomous **PEAS AI opponent**.
+- **[GhostHunter 2D – Probabilistic AI Maze Game](https://github.com/RameenSamoo/GhostHunter_AI-Lab)** (`Python`, `Pygame`, `NumPy`, `SQLite`, `Pytest`)
+Real-time 2D strategy game featuring a **Hidden Markov Model (Forward Filter)** for tracking an invisible ghost under partial observability, **CSP backtracking** maze generation, **BFS/A\*** optimal pathfinding, and an autonomous **PEAS AI opponent**.
 
-- **[ExpenseMate – Personal Finance & Expense Manager](https://github.com/RameenSamoo/ExpenseMate)** (`Python`, `Flask`, `SQLite`, `JavaScript`, `Chart.js`, `Pytest`)  
-  Full-stack financial management web application built with a strict **4-tier layered architecture** (`Controller → Service → Repository → Database`), versioned database migrations, interactive analytics dashboards, and automated testing.
+- **[ExpenseMate – Personal Finance & Expense Manager](https://github.com/RameenSamoo/ExpenseMate)** (`Python`, `Flask`, `SQLite`, `JavaScript`, `Chart.js`, `Pytest`)
+Full-stack financial management web application built with a strict **4-tier layered architecture** (`Controller → Service → Repository → Database`), versioned database migrations, interactive analytics dashboards, and automated testing.
 
-- **JourneyHub – Full-Stack Travel Planning System** (`MySQL`, `HTML5`, `CSS3`, `JavaScript`)  
-  Full-stack travel planning platform supporting custom itinerary building, user reviews, personalized destination recommendations, and a normalized relational MySQL database schema with an admin portal.
+- **[Restaurant Order Management System – Multithreaded OS Simulator](https://github.com/RameenSamoo/Restaurant-Order-Management-System)** (`C++20`, `ncurses`, `Linux`, `Multithreading & Synchronization`)  
+  Multithreaded restaurant simulation with a live **ncurses** terminal dashboard demonstrating 16 Operating Systems concepts using mutex locks, condition variables, semaphores, and atomic counters for safe concurrent access.
 
 ---
 
@@ -40,7 +40,7 @@
 ### 🛠️ Languages, Frameworks & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,html,css,flask,mysql,sqlite,linux,git,github,vscode,visualstudio,arduino&perline=8" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=py,cpp,c,java,js,html,css,flask,mysql,sqlite,linux,git,github,vscode,visualstudio,arduino&perline=8" alt="Tech Stack Icons" />
 </p>
 
 ---
@@ -48,13 +48,13 @@
 ### 📫 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rameen-samoo/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="45" />
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/RameenSamoo" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:rameensamoo@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="45" />
-  </a>
+<a href="https://www.linkedin.com/in/rameen-samoo/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="45" />
+</a>&nbsp;&nbsp;
+<a href="https://github.com/RameenSamoo" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="45" />
+</a>&nbsp;&nbsp;
+<a href="mailto:rameensamoo@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="45" />
+</a>
 </p>
